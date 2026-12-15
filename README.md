@@ -106,9 +106,3 @@ If you are reporting a bug, please include:
 
 -   [MIT © 2022 Ahnaf An Nafee](https://github.com/ahnafnafee/action-upload-gofile/blob/master/LICENSE)
 -   [MIT © 2019 Ronak Doshi](https://github.com/rnkdsh/action-upload-diawi/blob/master/LICENSE)
-
-## 💖 Support
-
-If you feel generous and want to show some extra appreciation:
-
-<p><a href="https://ko-fi.com/ahnafnafee"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="ahnafnafee" /></a></p>
